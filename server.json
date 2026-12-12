@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "email.faraday/faraday",
   "title": "Faraday",
-  "description": "Search, sort and act on your Gmail or Outlook inbox from any AI tool, with Faraday's organised view.",
-  "version": "1.0.0",
+  "description": "Faraday's sorted, enriched inbox in any AI tool: amounts, due dates, categories and actions.",
+  "version": "1.0.2",
   "websiteUrl": "https://faraday.email/blog/faraday-mcp-server-launch-2026",
   "icons": [
     {

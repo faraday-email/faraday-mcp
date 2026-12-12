@@ -1,13 +1,13 @@
 # Faraday MCP server
 
-Your Gmail or Outlook inbox, already sorted by [Faraday](https://faraday.email), inside Claude, ChatGPT, Cursor, VS Code and any AI tool that supports MCP.
+Your Faraday inbox, with every email sorted and enriched, now inside every AI tool you use. It works inside Claude, ChatGPT, Cursor, VS Code and any AI tool that supports MCP, and [Faraday](https://faraday.email) is the email client behind it.
 
 **Server URL:** `https://core.faraday.email/mcp` (Streamable HTTP, sign in with OAuth)
 
 This repository holds the listing details and setup instructions. The server itself is hosted by Faraday, so there is nothing to install or run.
 
 ## What it does
-Faraday sorts every email into clear sections (real people, bills and transactions, bookings, updates, newsletters and notifications) and picks out amounts, due dates, brands and codes. Through MCP your AI tool can search that organised inbox and act on it: reply, forward, save drafts, archive, mark as paid or done, snooze, move between sections and mute threads. Sending is a separate permission you choose to grant.
+Faraday is an AI email client for Gmail and Outlook accounts. It does the sorting work as each email arrives: it places the message in a category, and it pulls out the details that matter, such as bill amounts, due dates, payment status, booking times, order status and the brand behind the message. This server connects that enriched inbox to Claude, ChatGPT, Cursor and any other AI tool that supports MCP, a standard way for AI tools to use outside services. Your AI tool is no longer guessing from a plain list of messages. It can ask Faraday for exactly the emails you mean, and it can use actions that only Faraday offers, such as marking a bill as paid.
 
 ## Connect
 1. Open your AI tool's MCP or connectors settings.
@@ -51,10 +51,21 @@ grok mcp add --transport http faraday https://core.faraday.email/mcp
 | `unsubscribe` | Unsubscribe from the chosen message when unsubscribe data is available. |
 | `mute_thread` | Toggle mute on an existing mailbox thread. |
 
-## Example prompts
-- "Find unpaid bills over $200 due in the next 10 days."
-- "Gather my flight and hotel bookings for next week into one trip brief."
-- "List unread client emails this week and save draft replies for the urgent ones."
+## Things you can ask
+Once Faraday is connected, try asking your AI tool things like these.
+
+- "Collect all the paid invoices of $200 and above from last month and make an expense sheet from them."
+- "Schedule a daily digest of all Technology newsletters from The Ken at 8 am every day."
+- "Every Monday at 9 am, find my bills that are overdue or due in the next 7 days, add up what I owe in each currency, and list the payment links."
+- "Find the unpaid bills from my phone company and, once I confirm I've paid them, mark them as paid."
+- "Add up everything I spent last month on receipts and card transactions, grouped by food, shopping, travel and utilities."
+- "For each of my bank accounts, find the most recent transaction and tell me the balance it shows."
+- "Find my latest credit card statements and tell me, for each card, the amount due, the due date and the period it covers."
+- "Find orders over $100 that are still shipped or delayed, show the item, shop and amount for each, and tell me which one has waited the longest."
+- "Find the automatic out of office replies I got this week and list who is away, when they are back and who they say to contact instead."
+- "Show every sign in alert from the past week with the device and location, and point out any that look unusual."
+
+A note on schedules: Faraday does not run schedules itself. For the requests that say "every day" or "every Monday", your AI tool needs its own scheduled tasks feature. It runs the request at the time you choose, and Faraday answers the email questions and carries out the actions you have allowed each time.
 
 ## Support
 team@faraday.email · https://faraday.email · [@faraday_email](https://x.com/faraday_email)
