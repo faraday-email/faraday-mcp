@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "email.faraday/faraday",
+  "title": "Faraday",
+  "description": "Search, sort and act on your Gmail or Outlook inbox from any AI tool, with Faraday's organised view.",
+  "version": "1.0.0",
+  "websiteUrl": "https://faraday.email/blog/faraday-mcp-server-launch-2026",
+  "icons": [
+    {
+      "src": "https://faraday.email/assets/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://core.faraday.email/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/faraday-email/faraday-mcp",
+    "source": "github"
+  }
+}

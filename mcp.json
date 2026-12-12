@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "faraday": {
+      "url": "https://core.faraday.email/mcp"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "faraday",
+  "description": "Search and act on your Gmail or Outlook inbox, already sorted by Faraday.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Faraday (Hyprofound Technologies)",
+    "email": "team@faraday.email"
+  },
+  "homepage": "https://faraday.email",
+  "repository": "https://github.com/faraday-email/faraday-mcp",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "gmail",
+    "outlook",
+    "inbox",
+    "productivity"
+  ],
+  "logo": "https://faraday.email/assets/icons/icon-512.png",
+  "mcpServers": "./mcp.json"
+}
